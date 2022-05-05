@@ -1,7 +1,7 @@
 # Data Description
 The [file] csv contains a list of secondary and post-secondary schools along with their identifying code. The following columns are included.
 
-- Secondary School Code	(CEEB)
+- Secondary School Code	(CEEB, need to add this field under Account)
 - School Name	
 - Address Line #1	
 - Address Line #2	
